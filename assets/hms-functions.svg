@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" role="img" aria-labelledby="t d">
+<title id="t">Peta domain fungsi Hukum Minimum Usaha — HMS-002</title>
+<desc id="d">Dua belas domain fungsi dalam empat kelompok kawal dan dua belas Fungsi Fondasi Inti.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+<rect width="1240" height="600" rx="20" fill="#0f172a"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="40" y="44" font-size="22" font-weight="700" fill="#f8fafc">PETA DOMAIN FUNGSI — HMS-002</text>
+<text x="40" y="68" font-size="13" fill="#67e8f9">Arsitektur Fungsi Universal · 12 domain · 131 fungsi · 4 kelompok kawal</text>
+<rect x="960" y="26" width="240" height="30" rx="15" fill="#164e63"/>
+<text x="1080" y="46" font-size="12" fill="#a5f3fc" text-anchor="middle">HMS-002 · DRAFT v1.0.0</text>
+
+<!-- Kelompok A -->
+<rect x="40" y="88" width="260" height="34" rx="10" fill="url(#b)"/>
+<text x="170" y="110" font-size="13.5" font-weight="700" fill="#f8fafc" text-anchor="middle">KAWAL TATA KELOLA</text>
+<rect x="40" y="134" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="56" y="160" font-size="15" font-weight="700" fill="#67e8f9">GOV</text>
+<text x="284" y="160" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="56" y="182" font-size="12.5" fill="#e2e8f0">Tata Kelola &amp; Strategi</text>
+<rect x="40" y="208" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="56" y="234" font-size="15" font-weight="700" fill="#67e8f9">LEG</text>
+<text x="284" y="234" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="56" y="256" font-size="12.5" fill="#e2e8f0">Hukum &amp; Kepatuhan</text>
+<rect x="40" y="282" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="56" y="308" font-size="15" font-weight="700" fill="#67e8f9">RSK</text>
+<text x="284" y="308" font-size="11" fill="#94a3b8" text-anchor="end">10 fungsi</text>
+<text x="56" y="330" font-size="12.5" fill="#e2e8f0">Risiko &amp; Pengendalian</text>
+
+<!-- Kelompok B -->
+<rect x="340" y="88" width="260" height="34" rx="10" fill="url(#b)"/>
+<text x="470" y="110" font-size="13.5" font-weight="700" fill="#f8fafc" text-anchor="middle">KAWAL NILAI INTI</text>
+<rect x="340" y="134" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="356" y="160" font-size="15" font-weight="700" fill="#67e8f9">MKT</text>
+<text x="584" y="160" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="356" y="182" font-size="12.5" fill="#e2e8f0">Pasar &amp; Pelanggan</text>
+<rect x="340" y="208" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="356" y="234" font-size="15" font-weight="700" fill="#67e8f9">PRD</text>
+<text x="584" y="234" font-size="11" fill="#94a3b8" text-anchor="end">10 fungsi</text>
+<text x="356" y="256" font-size="12.5" fill="#e2e8f0">Produk &amp; Inovasi</text>
+<rect x="340" y="282" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="356" y="308" font-size="15" font-weight="700" fill="#67e8f9">OPS</text>
+<text x="584" y="308" font-size="11" fill="#94a3b8" text-anchor="end">11 fungsi</text>
+<text x="356" y="330" font-size="12.5" fill="#e2e8f0">Operasi &amp; Rantai Pasok</text>
+
+<!-- Kelompok C -->
+<rect x="640" y="88" width="260" height="34" rx="10" fill="url(#b)"/>
+<text x="770" y="110" font-size="13.5" font-weight="700" fill="#f8fafc" text-anchor="middle">KAWAL SUMBER DAYA</text>
+<rect x="640" y="134" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="656" y="160" font-size="15" font-weight="700" fill="#67e8f9">FIN</text>
+<text x="884" y="160" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="656" y="182" font-size="12.5" fill="#e2e8f0">Keuangan &amp; Akuntansi</text>
+<rect x="640" y="208" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="656" y="234" font-size="15" font-weight="700" fill="#67e8f9">TAX</text>
+<text x="884" y="234" font-size="11" fill="#94a3b8" text-anchor="end">8 fungsi</text>
+<text x="656" y="256" font-size="12.5" fill="#e2e8f0">Perpajakan</text>
+<rect x="640" y="282" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="656" y="308" font-size="15" font-weight="700" fill="#67e8f9">HRM</text>
+<text x="884" y="308" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="656" y="330" font-size="12.5" fill="#e2e8f0">SDM &amp; Budaya</text>
+
+<!-- Kelompok D -->
+<rect x="940" y="88" width="260" height="34" rx="10" fill="url(#b)"/>
+<text x="1070" y="110" font-size="13.5" font-weight="700" fill="#f8fafc" text-anchor="middle">KAWAL SISTEM &amp; JAMINAN</text>
+<rect x="940" y="134" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="956" y="160" font-size="15" font-weight="700" fill="#67e8f9">TEC</text>
+<text x="1184" y="160" font-size="11" fill="#94a3b8" text-anchor="end">12 fungsi</text>
+<text x="956" y="182" font-size="12.5" fill="#e2e8f0">Teknologi &amp; Data</text>
+<rect x="940" y="208" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="956" y="234" font-size="15" font-weight="700" fill="#67e8f9">QSE</text>
+<text x="1184" y="234" font-size="11" fill="#94a3b8" text-anchor="end">10 fungsi</text>
+<text x="956" y="256" font-size="12.5" fill="#e2e8f0">Mutu, K3 &amp; Lingkungan</text>
+<rect x="940" y="282" width="260" height="66" rx="10" fill="#0b2538" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="956" y="308" font-size="15" font-weight="700" fill="#67e8f9">ADM</text>
+<text x="1184" y="308" font-size="11" fill="#94a3b8" text-anchor="end">10 fungsi</text>
+<text x="956" y="330" font-size="12.5" fill="#e2e8f0">Administrasi &amp; Kesinambungan</text>
+
+<line x1="40" y1="372" x2="1200" y2="372" stroke="#164e63" stroke-width="1"/>
+<text x="40" y="398" font-size="14" font-weight="700" fill="#f8fafc">DUA BELAS FUNGSI FONDASI INTI (FFI) — SATU FUNGSI KRITIS MINIMUM DARI SETIAP DOMAIN</text>
+
+<!-- FFI baris 1 -->
+<rect x="30" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="42" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">GOV-01</text>
+<text x="42" y="445" font-size="10.5" fill="#d1fae5">Tujuan &amp; arah</text>
+<rect x="228" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="240" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">LEG-01</text>
+<text x="240" y="445" font-size="10.5" fill="#d1fae5">Legalitas dasar</text>
+<rect x="426" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="438" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">RSK-01</text>
+<text x="438" y="445" font-size="10.5" fill="#d1fae5">Register risiko</text>
+<rect x="624" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="636" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">FIN-01</text>
+<text x="636" y="445" font-size="10.5" fill="#d1fae5">Pencatatan transaksi</text>
+<rect x="822" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="834" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">TAX-02</text>
+<text x="834" y="445" font-size="10.5" fill="#d1fae5">Pajak inti</text>
+<rect x="1020" y="412" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="1032" y="429" font-size="12.5" font-weight="700" fill="#a7f3d0">MKT-06</text>
+<text x="1032" y="445" font-size="10.5" fill="#d1fae5">Penjualan</text>
+
+<!-- FFI baris 2 -->
+<rect x="30" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="42" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">PRD-01</text>
+<text x="42" y="493" font-size="10.5" fill="#d1fae5">Desain produk</text>
+<rect x="228" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="240" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">OPS-05</text>
+<text x="240" y="493" font-size="10.5" fill="#d1fae5">Pengiriman nilai</text>
+<rect x="426" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="438" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">HRM-03</text>
+<text x="438" y="493" font-size="10.5" fill="#d1fae5">Kepegawaian sah</text>
+<rect x="624" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="636" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">TEC-05</text>
+<text x="636" y="493" font-size="10.5" fill="#d1fae5">Cadangan data</text>
+<rect x="822" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="834" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">QSE-01</text>
+<text x="834" y="493" font-size="10.5" fill="#d1fae5">Standar mutu</text>
+<rect x="1020" y="460" width="190" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+<text x="1032" y="477" font-size="12.5" font-weight="700" fill="#a7f3d0">ADM-01</text>
+<text x="1032" y="493" font-size="10.5" fill="#d1fae5">Arsip &amp; rekaman</text>
+
+<text x="40" y="530" font-size="13" fill="#a5f3fc">Ukuran dan konteks menentukan kedalaman penerapan — bukan sebaliknya. FFI adalah lantai pemeriksaan, bukan daftar kewajiban.</text>
+<text x="40" y="560" font-size="11" fill="#64748b">Rancangan konseptual untuk tinjauan — bukan kewajiban hukum, bukan standar resmi, bukan bukti validasi.</text>
+<text x="1200" y="560" font-size="11" font-weight="700" fill="#64748b" text-anchor="end">HUKUM MINIMUM USAHA™ · by Gugun Gunara</text>
+</g>
+</svg>
