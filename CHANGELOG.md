@@ -15,4 +15,4 @@ Semua perubahan penting repository dicatat di sini. Format tanggal: YYYY-MM-DD.
 
 ### Catatan
 - Baseline ini tidak menyatakan bahwa HMS-001 sampai HMS-006 telah dipindahkan secara penuh.
-- Naskah sumber dan detail setiap dokumen tetap harus dikonsolidasikan dan diperiksa satu per satu.
+- Naskah sumber dan detail setiap dokumen tetap harus dikonsolidasikan dan diperiksa satu per satu.\n\n## [1.0.0-draft] — 2026-12-22\n- Menambahkan HMS-001 Foundational Doctrine sebagai baseline konsolidasi untuk tinjauan konseptual.\n- Memperbarui register dokumen dan indeks README.\n
