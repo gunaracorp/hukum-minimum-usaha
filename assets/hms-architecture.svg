@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" role="img" aria-labelledby="t"><title id="t">Lapisan arsitektur Hukum Minimum Usaha</title>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+<rect width="1100" height="250" rx="18" fill="#0f172a"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#f8fafc">
+<g><rect x="22" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="82" y="102" font-size="17" font-weight="700">DOKTRIN</text><text x="82" y="130" font-size="12">Mengapa</text></g>
+<g><rect x="157" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="217" y="102" font-size="17" font-weight="700">FUNGSI</text><text x="217" y="130" font-size="12">Apa</text></g>
+<g><rect x="292" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="352" y="102" font-size="17" font-weight="700">UKUR</text><text x="352" y="130" font-size="12">Seberapa</text></g>
+<g><rect x="427" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="487" y="102" font-size="17" font-weight="700">VALIDASI</text><text x="487" y="130" font-size="12">Apakah tepat</text></g>
+<g><rect x="562" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="622" y="102" font-size="17" font-weight="700">INSTRUMEN</text><text x="622" y="130" font-size="12">Bagaimana</text></g>
+<g><rect x="697" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="757" y="102" font-size="17" font-weight="700">DIAGNOSIS</text><text x="757" y="130" font-size="12">Apa prioritas</text></g>
+<g><rect x="832" y="55" width="120" height="115" rx="12" fill="url(#b)"/><text x="892" y="102" font-size="17" font-weight="700">OPERASI</text><text x="892" y="130" font-size="12">Eksekusi</text></g>
+<g><rect x="967" y="55" width="110" height="115" rx="12" fill="#065f46"/><text x="1022" y="102" font-size="16" font-weight="700">GOVERN</text><text x="1022" y="130" font-size="12">Kendalikan</text></g>
+<path d="M145 112h10m122 0h10m122 0h10m122 0h10m122 0h10m122 0h10m122 0h10" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dasharray" values="0 10;10 0" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="550" y="215" font-size="14" fill="#a5f3fc">Siklus pembelajaran dan perbaikan berkelanjutan</text>
+</g></svg>
