@@ -10,7 +10,7 @@ Register ini dipakai untuk mencegah dokumen terlupa, duplikasi kode, dan klaim p
 
 | Kode | Judul | Status awal | Dependensi utama | Tindakan |
 |---|---|---|---|---|
-| HMS-001 | Foundational Doctrine | Draft v1.0; naskah perlu dikonsolidasikan | — | Impor naskah sumber, review doktrin |
+| HMS-001 | Foundational Doctrine | Draft v1.0.0 — baseline konsolidasi tersedia; menunggu tinjauan konseptual | — | Tinjau definisi, prinsip, ruang lingkup, dan batas klaim |
 | HMS-002 | Universal Functional Architecture | Draft v1.0; naskah perlu dikonsolidasikan | HMS-001 | Review fungsi, batas dan konteks |
 | HMS-003 | Assessment & Measurement Framework | Draft v1.0; naskah perlu dikonsolidasikan | HMS-001, 002 | Review konstruk dan metode ukur |
 | HMS-004 | Pilot Testing, Validation & Independent Review Protocol | Draft v1.0; naskah perlu dikonsolidasikan | HMS-001–003 | Review protokol dan etika |
@@ -48,7 +48,7 @@ Sebuah dokumen hanya boleh ditandai “selesai” bila:
 
 | Tanggal | Kode | Versi | Ringkasan | Penanggung jawab | Bukti |
 |---|---|---|---|---|---|
-| 2026-12-22 | REPOSITORY | 0.1.0-draft | Baseline repository dan register awal dibuat | Pengelola repository | Commit GitHub |
+| 2026-12-22 | REPOSITORY | 0.1.0-draft | Baseline repository dan register awal dibuat | Pengelola repository | Commit GitHub |\n| 2026-12-22 | HMS-001 | 1.0.0-draft | Doktrin fondasional dikonsolidasikan dan ditambahkan ke repository; menunggu tinjauan konseptual | Pengelola Metodologi HMS | Commit GitHub |
 
 ## E. Item yang belum boleh diasumsikan selesai
 
