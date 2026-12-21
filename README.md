@@ -15,8 +15,8 @@ data kalibrasi, prompt internal, atau rahasia dagang di repository publik.
 **Kerangka berpikir untuk memahami, membangun, menilai, dan meningkatkan fondasi organisasi secara bertahap.**
 
 [![Status](https://img.shields.io/badge/status-Research%20%26%20Development-2563eb?style=for-the-badge)](docs/00-governance/STATUS.md)
-[![Language](https://img.shields.io/badge/bahasa-Indonesia-16a34a?style=for-the-badge)](#bahasa)
-[![Version](https://img.shields.io/badge/release-0.1.0--draft-f59e0b?style=for-the-badge)](CHANGELOG.md)
+[![Language](https://img.shields.io/badge/bahasa-Indonesia-16a34a?style=for-the-badge)](#bahasa-dan-aksesibilitas)
+[![Version](https://img.shields.io/badge/release-0.2.0--draft-f59e0b?style=for-the-badge)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](NOTICE.md)
 
 **By Gugun Gunara — GConsultant.web.id**
@@ -63,6 +63,14 @@ HMS dikembangkan melalui lapisan yang saling terkait:
 7. **Dokumentasi operasional** — kebijakan, SOP, formulir, catatan, dan bukti pelaksanaan.
 8. **Tata kelola metodologi** — kendali dokumen, perubahan, versi, hak kekayaan intelektual, dan audit trail.
 
+### Peta domain fungsi (HMS-002)
+
+<div align="center">
+<img src="assets/hms-functions.svg" alt="Peta 12 domain fungsi Hukum Minimum Usaha" width="100%">
+</div>
+
+Lapisan fungsi diterjemahkan oleh HMS-002 menjadi **12 domain** dalam empat kelompok kawal dan **131 fungsi** yang masing-masing memiliki hasil utama dan bukti minimum, dilengkapi **dua belas Fungsi Fondasi Inti** serta lima profil penerapan proporsional. Lihat [HMS-002](docs/02-architecture/HMS-002-UNIVERSAL-FUNCTIONAL-ARCHITECTURE.md).
+
 ## Peta dokumen
 
 Daftar ini adalah **register induk**. Status menunjukkan kondisi dokumentasi, bukan pengesahan atau validasi ilmiah.
@@ -70,7 +78,7 @@ Daftar ini adalah **register induk**. Status menunjukkan kondisi dokumentasi, bu
 | Kode | Dokumen | Status |
 |---|---|---|
 | [HMS-001](docs/01-doctrine/HMS-001-FOUNDATIONAL-DOCTRINE.md) | Foundational Doctrine | Draft v1.0.0 — baseline tersedia; menunggu tinjauan konseptual |
-| HMS-002 | Universal Functional Architecture | Draft v1.0 — perlu konsolidasi naskah sumber |
+| [HMS-002](docs/02-architecture/HMS-002-UNIVERSAL-FUNCTIONAL-ARCHITECTURE.md) | Universal Functional Architecture | Draft v1.0.0 — baseline tersedia; menunggu tinjauan konseptual |
 | HMS-003 | Assessment & Measurement Framework | Draft v1.0 — perlu konsolidasi naskah sumber |
 | HMS-004 | Pilot Testing, Validation & Independent Review Protocol | Draft v1.0 — perlu konsolidasi naskah sumber |
 | HMS-005 | Methodology Governance, Intellectual Property & Version Control Framework | Draft v1.0 — perlu konsolidasi naskah sumber |
@@ -140,12 +148,17 @@ Lihat [Status dan batas klaim](docs/00-governance/STATUS.md), [Kebijakan keamana
 ├── SECURITY.md
 ├── assets/
 │   ├── hms-hero.svg
-│   └── hms-architecture.svg
+│   ├── hms-architecture.svg
+│   └── hms-functions.svg
 └── docs/
-    └── 00-governance/
-        ├── STATUS.md
-        ├── REGISTER-DOKUMEN.md
-        └── TEMPLATE-METADATA-DOKUMEN.md
+    ├── 00-governance/
+    │   ├── STATUS.md
+    │   ├── REGISTER-DOKUMEN.md
+    │   └── TEMPLATE-METADATA-DOKUMEN.md
+    ├── 01-doctrine/
+    │   └── HMS-001-FOUNDATIONAL-DOCTRINE.md
+    └── 02-architecture/
+        └── HMS-002-UNIVERSAL-FUNCTIONAL-ARCHITECTURE.md
 ```
 
 Struktur akan bertambah seiring dokumen disusun, ditinjau, dan disetujui. Jangan menganggap daftar rencana sebagai dokumen yang sudah tersedia.
