@@ -9,7 +9,7 @@
 | Pemrakarsa/pengembang | Gugun Gunara |
 | Kanal | GConsultant.web.id |
 | Status | Research & Development |
-| Versi repository awal | 0.1.0-draft |
+| Versi repository saat ini | 0.2.0-draft (baseline awal: 0.1.0-draft) |
 | Bahasa utama | Bahasa Indonesia |
 | Klasifikasi | Proprietary methodology documentation |
 
@@ -32,7 +32,7 @@ Sebelum ada penelitian dan bukti yang memadai, dilarang menyatakan bahwa HMS:
 ## Tahapan pengembangan
 
 1. Inventarisasi seluruh naskah sumber dan aset.
-2. Konsolidasi dokumen HMS-001 sampai HMS-006.
+2. Konsolidasi dokumen HMS-001 sampai HMS-006 (berjalan: HMS-001 dan HMS-002 tersedia sebagai draft untuk tinjauan konseptual).
 3. Penyusunan HMS-007 dan dokumen lanjutan secara berurutan.
 4. Tinjauan internal dan pemeriksaan konsistensi.
 5. Pilot terbatas dengan persetujuan organisasi peserta.
