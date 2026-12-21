@@ -69,7 +69,7 @@ Daftar ini adalah **register induk**. Status menunjukkan kondisi dokumentasi, bu
 
 | Kode | Dokumen | Status |
 |---|---|---|
-| HMS-001 | Foundational Doctrine | Draft v1.0 — perlu konsolidasi naskah sumber |
+| [HMS-001](docs/01-doctrine/HMS-001-FOUNDATIONAL-DOCTRINE.md) | Foundational Doctrine | Draft v1.0.0 — baseline tersedia; menunggu tinjauan konseptual |
 | HMS-002 | Universal Functional Architecture | Draft v1.0 — perlu konsolidasi naskah sumber |
 | HMS-003 | Assessment & Measurement Framework | Draft v1.0 — perlu konsolidasi naskah sumber |
 | HMS-004 | Pilot Testing, Validation & Independent Review Protocol | Draft v1.0 — perlu konsolidasi naskah sumber |
